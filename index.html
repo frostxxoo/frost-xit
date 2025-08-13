@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PAINEL JZN SENSI STYLE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="panel">
+    <div class="header">PAINEL HEATRICK VIP frost.ff</div>
+    <div class="tabs">
+      <div class="tab active" data-tab="aimbot">Headtrick</div>
+      <div class="tab" data-tab="esp">Bypass</div>
+      <div class="tab" data-tab="misc">Fps</div>
+      <div class="tab" data-tab="settings">Settings</div>
+    </div>
+
+    <!-- AIMBOT -->
+    <div class="content active" id="aimbot">
+      <div class="option-group">
+        <div class="option"><label><input type="checkbox" />  Codigos</label></div>
+        <div class="option"><label><input type="checkbox" />  Headtrick</label></div>
+        <div class="option"><label>Regular % Auxilar:</label><input class="slider-input" type="range" min="0" max="3000" value="1070" /></div>
+        <div class="option"><label>Modo Sensi:</label>
+          <select class="select-box">
+            <option value="cabeca">Sensi Alta</option>
+            <option value="peito">Sensi Baixa</option>
+            <option value="pes">Sensi Media</option>
+          </select>
+        </div>
+        <div class="option"><label>Tipo de Mira:</label></div>
+        <div class="radio-group">
+          <label><input type="radio" name="tipoAimbot" checked /> Precisa</label>
+          <label><input type="radio" name="tipoAimbot" /> Rapida</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- ESP -->
+    <div class="content" id="esp">
+      <div class="option-group">
+        <div class="option"><label><input type="checkbox" /> Anti ban</label></div>
+        <div class="option"><label><input type="checkbox" /> Anti Blacklist</label></div>
+        <div class="option"><label><input type="checkbox" /> Anti Denuncias</label></div>
+        <div class="option"><label><input type="checkbox" /> Disfarce</label></div>
+        <div class="option"><label><input type="checkbox" /> Health</label></div>
+        <div class="option"><label><input type="checkbox" /> Id ocult</label></div>
+        <div class="option"><label><input type="checkbox" /> Distance</label></div>
+        <div class="option"><label><input type="checkbox" /> Nearby enemies count</label></div>
+        <div class="option"><label>Counter text size:</label><input class="slider-input" type="range" min="10" max="500" value="205" /></div>
+      </div>
+    </div>
+
+    <!-- MISC -->
+    <div class="content" id="misc">
+      <div class="option-group">
+        <div class="option"><label><input type="checkbox" /> FPS limitedS</label></div>
+        <div class="option"><label><input type="checkbox" /> 60 Hz</label></div>
+        <div class="option"><label><input type="checkbox" /> Bateria Boost</label></div>
+        <div class="option"><label><input type="checkbox" /> Melhorar Touch</label></div>
+      </div>
+    </div>
+
+    <!-- SETTINGS -->
+    <div class="content" id="settings">
+      <div class="option-group">
+        <div class="option"><label><input type="checkbox" /> Reset All</label></div>
+        <div class="option"><label><input type="checkbox" /> Inject File</label></div>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="particles-bg"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
